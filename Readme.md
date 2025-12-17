@@ -24,14 +24,14 @@ POSTGRES_PASSWORD=1
 POSTGRES_SSL_MODE=disable
 </code></pre>
 
-<h3>3. Запуск приложения</h3>
+<h3>2. Запуск приложения</h3>
 <p>Приложение будет доступно по адресам:</p>
 <ul>
   <li>API: <a href="http://localhost:8080" target="_blank">http://localhost:8080</a></li>
   <li>Swagger UI: <a href="http://localhost:8080/swagger/index.html" target="_blank">http://localhost:8080/swagger/index.html</a></li>
 </ul>
 
-<h4>Docker Compose</h4>
+<h4>3. Запуск</h4>
 <pre><code>make dockerRun
 </code></pre>
 
