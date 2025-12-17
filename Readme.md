@@ -36,5 +36,8 @@ POSTGRES_SSL_MODE=disable
 </code></pre>
 
 <h3>4. Остановка и удаление</h3>
-<pre><code>make dockerClear
-</code></pre>
+<pre><code>make dockerClear </code></pre>
+
+<h3>5. Тесты</h3> 
+<p>Для запуска всех тестов выполните:</p> 
+<pre><code>go test -v -cover -coverpkg ./... ./... </code></pre>
